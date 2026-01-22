@@ -1,0 +1,20 @@
+{
+    "name": "games.nanana.nanimcp.editor",
+    "rootNamespace": "games.nanana.nanimcp.editor",
+    "references": [
+        "games.nanana.nanimcp.runtime",
+        "Elringus.Naninovel.Runtime",
+        "Elringus.Naninovel.Editor"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

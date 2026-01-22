@@ -1,0 +1,23 @@
+{
+    "name": "games.nanana.nanimcp",
+    "version": "0.1.0",
+    "displayName": "Nani MCP Server",
+    "description": "Model Context Protocol server for Naninovel, enabling AI-assisted visual novel development with screenshot support.",
+    "unity": "2021.3",
+    "documentationUrl": "",
+    "license": "MIT",
+    "dependencies": {
+        "com.elringus.naninovel": "1.21.0",
+        "com.unity.nuget.newtonsoft-json": "3.2.1"
+    },
+    "author": {
+        "name": "Nanana Games",
+        "url": "https://nanana.games"
+    },
+    "keywords": [
+        "naninovel",
+        "mcp",
+        "ai",
+        "visual-novel"
+    ]
+}
